@@ -3,5 +3,5 @@
 window.UMMA = {
   url: "https://mlgwgdydayvbsgispjmd.supabase.co",
   kunci: "sb_publishable_viC_jAVzAprcL3R5xlMZxw_yCy_R4yD",
-  domainAkun: "hp.ummamuda.my.id" // nomor HP disimpan sebagai 628xxx@domain ini; tidak ada email yang dikirim
+  domainAkun: "ngojek.vercel.app" // nomor HP disimpan sebagai 628xxx@domain ini; tidak ada email yang dikirim
 };
